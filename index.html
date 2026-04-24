@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project MVP</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <!-- navbar -->
+    <nav class="navbar", class="scrolled">
+        <div class="logo">MUFIDA</div>
+        <div class="menu-icon">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <!-- menu utama (hanya tampil di laptop) -->
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Hamburger menu (untuk tablet & hp) -->
+        <div class="mobile-menu" onclick="toggleMenu()" id="subMenu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- hero sectiona -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi! I'm Mufida.</h1>
+            <p>Creative Designer & Developer located in New York.</p>
+            <p class="specialized">Specialized in <span class="dynamic-text"></span></p>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <!-- about me sections -->
+    <section id="about" class="about-section">
+        <div class="container">
+          <div class="about-content">
+            <div class="about-image">
+              <img src="../img/fdd.jpg" alt="Fida">
+            </div>
+            <div class="about-text">
+              <h2>ABOUT ME.</h2>
+              <h4>Web Developer</h4>
+              <p>
+                I'm <strong>Mufida</strong> Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to specimen book.
+              </p>
+              <p>
+                It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English
+              </p>
+      
+              <div class="social-icons">
+                <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com"><i class="fab fa-twitter"></i></a>
+                <a href="https://dribbleup.com"><i class="fab fa-dribbble"></i></a>
+                <a href="https://support.google.com"><i class="fab fa-google-plus-g"></i></a>
+                <a href="https://www.pinterest.com"><i class="fab fa-pinterest-p"></i></a>
+              </div>
+      
+              <a href="https://kalvin.netlify.app/index-main" class="download-btn" download>DOWNLOAD CV</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+
+    <!-- services sections -->
+    <section id="services">
+        <div class="container">
+            <h3>SERVICES</h3>
+            <h2>WHAT I CAN DO</h2>
+
+            <div class="service">
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h4>WEB DESIGN</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem has been the industry's standard dummy text ever.</p>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h4>WEB DEVELOPMENT</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem has been the industry's standard dummy text ever.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>RESPONSIVE DESIGN</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem has been the industry's standard dummy text ever.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h4>BRANDING IDENTITY</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem has been the industry's standard dummy text ever.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h4>CREATIVE DESIGN</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem has been the industry's standard dummy text ever.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-life-ring"></i>
+                    </div>
+                    <h4>SUPPORT</h4>
+                    <p>Lorem Ipsum is simply dummy text of the Lorem has been the industry's standard dummy text ever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- stats section -->
+    <section class="stats">
+        <div class="stat-item">
+            <i class="fas fa-users"></i>
+            <h2 class="counter" data-target="220">0</h2>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-thumbs-up"></i>
+            <h2 class="counter" data-target="700">0</h2>
+            <p>Projects Completed</p>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-code"></i>
+            <h2 class="counter" data-target="1100">0</h2>
+            <p>Lines Of Code</p>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-trophy"></i>
+            <h2 class="counter" data-target="160">0</h2>
+            <p>Awards Achieved</p>
+        </div>
+    </section>
+
+    <!-- work section -->
+    <section id="work">
+        <div class="container">
+            <h2>PORTFOLIO</h2>
+            <h3>WORK I HAVE DONE</h3>
+            <div class="work-menu">
+                <ul>
+                    <li class="active" data-filter="all">ALL</li>
+                    <li data-filter="applications">APPLICATIONS</li>
+                    <li data-filter="web-design">WEB DESIGN</li>
+                    <li data-filter="development">DEVELOPMENT</li>
+                </ul>
+            </div>
+
+            <div class="work-items">
+
+                <div class="item applications">
+                    <a href="#g1">
+                        <img src="../img/1.jpg" alt="Application">
+                        <span>APPLICATION</span>
+                    </a>
+                    <div class="overlay" id="g1">
+                        <a href="#work" class="close">close</a>
+                        <img src="../img/1.jpg" alt="Application">
+                        <a href="#g2" class="next">next</a>
+                    </div>
+                </div>
+
+                <div class="item applications">
+                    <a href="#g2">
+                        <img src="../img/2.jpg" alt="Application">
+                        <span>APPLICATION</span>
+                    </a>
+                    <div class="overlay" id="g2">
+                        <a href="#work" class="close">close</a>
+                        <a href="#g1" class="prev">prev</a>
+                        <img src="../img/2.jpg" alt="Application">
+                        <a href="#g3" class="next">next</a>
+                    </div>
+                </div>
+
+                <div class="item web-design">
+                    <a href="#g3">
+                        <img src="../img/3.jpg" alt="Web Design">
+                        <span>WEB DESIGN</span>
+                    </a>
+                    <div class="overlay" id="g3">
+                        <a href="#work" class="close">close</a>
+                        <a href="#g2" class="prev">prev</a>
+                        <img src="../img/3.jpg" alt="Web Design">
+                        <a href="#g4" class="next">next</a>
+                    </div>
+                </div>
+
+                <div class="item web-design">
+                    <a href="#g4">
+                        <img src="../img/4.jpg" alt="Web Design">
+                        <span>WEB DESIGN</span>
+                    </a>
+                    <div class="overlay" id="g4">
+                        <a href="#work" class="close">close</a>
+                        <a href="#g3" class="prev">prev</a>
+                        <img src="../img/4.jpg" alt="Web Design">
+                        <a href="#g5" class="next">next</a>
+                    </div>
+                </div>
+
+                <div class="item web-design">
+                    <a href="#g5">
+                        <img src="../img/5.jpg" alt="Web Design">
+                        <span>WEB DESIGN</span>
+                    </a>
+                    <div class="overlay" id="g5">
+                        <a href="#work" class="close">close</a>
+                        <a href="#g4" class="prev">prev</a>
+                        <img src="../img/5.jpg" alt="Web Design">
+                        <a href="#g6" class="next">next</a>
+                    </div>
+                </div>
+
+                <div class="item web-design">
+                    <a href="#g6">
+                        <img src="../img/6.jpg" alt="Web Design">
+                        <span>WEB DESIGN</span>
+                    </a>
+                    <div class="overlay" id="g6">
+                        <a href="#work" class="close">close</a>
+                        <a href="#g5" class="prev">prev</a>
+                        <img src="../img/6.jpg" alt="Web Design">
+                        <a href="#g7" class="next">next</a>
+                    </div>
+                </div>
+
+                <div class="item development">
+                    <a href="#g7">
+                        <img src="../img/7.jpg" alt="Development">
+                        <span>DEVELOPMENT</span>
+                    </a>
+                    <div class="overlay" id="g7">
+                        <a href="#work" class="close">close</a>
+                        <a href="#g6" class="prev">prev</a>
+                        <img src="../img/7.jpg" alt="Development">
+                        <a href="#g8" class="next">next</a>
+                    </div>
+                </div>
+
+                <div class="item development">
+                    <a href="#g8">
+                        <img src="../img/8.jpg" alt="Development">
+                        <span>DEVELOPMENT</span>
+                    </a>
+                    <div class="overlay" id="g8">
+                        <a href="#work" class="close">close</a>
+                        <a href="#g7" class="prev">prev</a>
+                        <img src="../img/8.jpg" alt="Development">
+                    </div>
+                </div>
+
+                <div class="clear"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- blog section -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+        <h3>BLOG</h3>
+        <h2>LATEST NEWS</h2>
+    
+        <div class="blog-cards">
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="../img/gusu1.jpeg" alt="kiming">
+                </div>
+                <div class="blog-content">
+                    <h4>The best of web design and web design inspiration</h4>
+                    <p>All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first ...</p>
+                    <div class="blog-footer">
+                    <a href="../MVPc/singleblog.html">Read More</a>
+                    <span>1/April/2024</span>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="blog-card hide-on-mobile">
+                <div class="blog-image">
+                    <img src="../img/mingcute.jpg" alt="kiming">
+                </div>
+                <div class="blog-content">
+                    <h4>The best of web design and web design inspiration</h4>
+                    <p>All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first ...</p>
+                    <div class="blog-footer">
+                    <a href="../MVPc/singleblog.html">Read More</a>
+                    <span>1/April/2024</span>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="blog-card hide-on-mobile">
+                <div class="blog-image">
+                    <img src="../img/gusu2.jpeg" alt="kiming">
+                </div>
+                <div class="blog-content">
+                    <h4>The best of web design and web design inspiration</h4>
+                    <p>All the Lorem Ipsum generators on the Internet tend to repeat predefined chunks as necessary, making this the first ...</p>
+                    <div class="blog-footer">
+                    <a href="../MVPc/singleblog.html">Read More</a>
+                    <span>1/April/2024</span>
+                    </div>
+                </div>
+        </div>
+        </div>
+        
+        <div class="view-more">
+            <a href="../MVPc/blogl.html"><button>VIEW MORE</button></a>
+            
+        </div>
+    </section>
+    
+
+    <!-- testimoni section -->
+    <section class="testimonial-container">
+        <div class="testimonial">
+            <div class="testimonial-img">
+                <img src="../img/fd.png" alt="Fida">
+            </div>
+            <h2 class="testimonial-name">Mufida</h2>
+            <p class="testimonial-role">Creative Director</p>
+            <p class="testimonial-text">
+                Dolor facilis veritatis doloremque dicta eos. Voluptate earum nulla ad et esse. Saepe asperiores nisi facere ipsum corporis. Dolorem praesentium tenetur tempore dolorem illum autem? Veritatis fuga quasi sunt tenetur. Expedita id eaque incidunt beatae nesciunt! In similique exercitationem tempore excepturi placeat nostrum ducimus dicta temporibus quas!
+            </p>
+            <div class="testimonial-indicators">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact sections -->
+    <section id="contact" class="contact">
+        <h2>CONTACT</h2>
+        <h1>GET IN TOUCH</h1>
+        <form id="contactForm">
+        <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Name" />
+            <span class="underline"></span>
+            <div class="error-message">Please enter your name!</div>
+        </div>
+        <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Email" />
+            <span class="underline"></span>
+            <div class="error-message">Please enter a vlid email!</div>
+        </div>
+        <div class="form-group">
+            <textarea id="message" name="message" placeholder="How can we help you?"></textarea>
+            <span class="underline"></span>
+            <div class="error-message">Please fill out this field</div>
+        </div>
+        <div class="form-group full-width">
+            <button type="submit">SEND MESSAGE</button>
+        </div>
+        </form>
+    </section>
+    <div id="successMessage" class="success-popup">Submitted successfully!</div>
+
+    <!-- footers sections -->
+    <footer>
+        <div class="footer-content">
+            <h4 href="#contact"> <b>Mufida</b>  <br> lorem Ipsum donor sit.</h4>
+            <h4 href="whatsapp.com"> <b>Phone</b> <br> (+62) 8135 9683 249</h4>
+            <h4 href="mu4fida.com"> <b>Email</b> <br> mu4fida@gmail.com </h4>
+            <h4> <b>Address</b> <br> 123 lorem ipsum Probolinggo, IDN.</h4>
+        </div>
+        <div class="footer-bottom">
+            <p>Mufida © 2025. All Right Reserved</p>
+        </div>
+    </footer>
+
+</body>
+</html>
